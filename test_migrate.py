@@ -18,6 +18,8 @@ assert to_package("JuliusBrussee/caveman", "c1") == {"name": "caveman", "source"
 assert to_package("anthropics/claude-plugins-official/plugins/hookify", "c2") == {
     "name": "hookify", "source": "https://github.com/anthropics/claude-plugins-official", "subdir": "plugins/hookify", "ref": "c2"}
 assert to_package({"git": "https://github.com/obra/superpowers"}, "c3") == {"name": "superpowers", "source": "obra/superpowers", "ref": "c3"}
+assert to_package("pbakaus/impeccable/plugin", "c4") == {
+    "name": "impeccable", "source": "https://github.com/pbakaus/impeccable", "subdir": "plugin", "ref": "c4"}
 
 data = {
     "dependencies": {"apm": ["JuliusBrussee/caveman", "anthropics/claude-plugins-official/plugins/hookify", "a/missing"]},

@@ -60,7 +60,10 @@ def to_package(ref, commit):
         parts = ref.split("#", 1)[0].split("/")
         url, sub = "https://github.com/" + "/".join(parts[:2]), "/".join(parts[2:])
     # Claude Code clones git-subdir sources only from a full URL.
-    pkg = {"name": (sub or url).rstrip("/").rsplit("/", 1)[-1], "source": url if sub else github_slug(url) or url}
+    name = (sub or url).rstrip("/").rsplit("/", 1)[-1]
+    if name == "plugin":  # a generic plugin/ folder takes the repository's name
+        name = url.rstrip("/").rsplit("/", 1)[-1]
+    pkg = {"name": name, "source": url if sub else github_slug(url) or url}
     if sub:
         pkg["subdir"] = sub
     pkg["ref"] = commit
