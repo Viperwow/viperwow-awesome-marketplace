@@ -66,6 +66,56 @@
         "sha": "ea10b213686c90bb1984b2016937310e05336cf3",
         "tag_pattern": "v{version}"
       }
+    },
+    {
+      "name": "fast-anything",
+      "description": "Finds what is actually slow, tries a fix in a private copy and proves the time saved, with the diff and the memory cost. Needs the fast-anything CLI on PATH.",
+      "category": "Productivity",
+      "source": {
+        "source": "github",
+        "repo": "EL4CTEO/fast-anything",
+        "ref": "632f1fbcca5edff8f648c0db286e7555765ccf95",
+        "sha": "632f1fbcca5edff8f648c0db286e7555765ccf95",
+        "tag_pattern": "v{version}"
+      }
+    },
+    {
+      "name": "shrink-anything",
+      "description": "Deletes dead code, files, dependencies and assets, and keeps each cut only if your own tests still pass. Needs the shrink-anything CLI on PATH.",
+      "category": "Productivity",
+      "source": {
+        "source": "github",
+        "repo": "EL4CTEO/shrink-anything",
+        "ref": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
+        "sha": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
+        "tag_pattern": "v{version}"
+      }
+    },
+    {
+      "name": "rust-anything",
+      "description": "Moves your app to Rust one piece at a time, checked against the original's recorded behavior at every step. Needs the rust-anything CLI on PATH.",
+      "category": "Productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "path": "plugin",
+        "ref": "c2f0a304c89c233818ff953ada96edafe5449004",
+        "sha": "c2f0a304c89c233818ff953ada96edafe5449004",
+        "tag_pattern": "v{version}"
+      }
+    },
+    {
+      "name": "impeccable",
+      "description": "Gives your agent a design vocabulary: steer with polish and bolder, review with critique and audit, and catch AI slop before it ships.",
+      "category": "Design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable",
+        "path": "plugin",
+        "ref": "509ebf43a9540fce3ce67f904ce05768db76649d",
+        "sha": "509ebf43a9540fce3ce67f904ce05768db76649d",
+        "tag_pattern": "v{version}"
+      }
     }
   ]
 }
