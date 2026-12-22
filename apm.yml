@@ -12,7 +12,7 @@ dependencies:
   - DietrichGebert/ponytail
   - mksglu/context-mode
   - JuliusBrussee/caveman
-  - git: https://github.com/obra/superpowers
+  - obra/superpowers
   - anthropics/claude-plugins-official/plugins/hookify
   - EL4CTEO/fast-anything
   - EL4CTEO/shrink-anything
