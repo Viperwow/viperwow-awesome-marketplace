@@ -21,6 +21,26 @@ You can also edit `apm.yml` by hand. An entry is `owner/repo`, `owner/repo/sub/d
 
 ## Install on a device
 
+Every plugin, with the tools it needs, for Claude Code and Codex at user scope:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Viperwow/viperwow-awesome-marketplace/main/install.sh | sh      # macOS, Linux
+```
+
+```powershell
+irm https://raw.githubusercontent.com/Viperwow/viperwow-awesome-marketplace/main/install.ps1 | iex           # Windows
+```
+
+It shows what it will install and asks before it starts. `sh -s -- --yes` or `-Yes` skips the question, `--dry-run` or `-DryRun` only shows the tables. On Windows pass them as `& ([scriptblock]::Create((irm .../install.ps1))) -Yes`.
+
+The tools come from [mise](https://mise.jdx.dev): exact versions in `install/mise.toml`, sha256 sums in `install/mise.lock`. mise itself comes from its GitHub release, checked against `install/mise-release.sha256`. A tool that is already there and meets what the plugins need stays as it is. `install/dependencies.tsv` lists the tools and the versions the plugins need, `install/plugins.tsv` the parts of each plugin and what each part needs. The log of every run is in `~/.local/state/viperwow-awesome-marketplace/logs` or `%LOCALAPPDATA%\viperwow-awesome-marketplace\logs`.
+
+After a change to `install/mise.toml`, run from `install/`:
+
+```bash
+mise lock --platform linux-x64,linux-arm64,macos-x64,macos-arm64,windows-x64
+```
+
 The whole set, through APM:
 
 ```bash
@@ -43,6 +63,7 @@ Then install a plugin as `NAME@viperwow-awesome-marketplace`.
 
 ```bash
 uv run test_migrate.py
+uv run test_install.py   # the installer's data files agree with each other and with the catalogs
 ```
 
 ## Commits and releases

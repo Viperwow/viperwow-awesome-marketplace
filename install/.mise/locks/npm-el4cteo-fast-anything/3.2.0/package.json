@@ -1,0 +1,7 @@
+{
+  "name": "mise-npm-install",
+  "private": true,
+  "dependencies": {
+    "@el4cteo/fast-anything": "3.2.0"
+  }
+}

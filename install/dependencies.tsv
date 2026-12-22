@@ -1,0 +1,18 @@
+# Tools the plugins need, read by install.sh and install.ps1. Fields are tab-separated.
+# tool: name shown in the tables. type: cli, runtime or manager.
+# required: the versions that work: * (any), >=X.Y.Z or an exact X.Y.Z.
+# version: what the installer puts in when the tool is missing or does not meet required.
+#   mise tools: keep it equal to mise.toml. npm/npx: the npm that comes with that node.
+# source: where it comes from. mise: the mise tool id, or - when it does not come from mise.
+# needs: the row that must be in place first. plugin: the plugin it is for, or - for every run.
+# Rows for every run come first, in the order they get installed; the rest are sorted at run time.
+# tool	type	required	version	source	mise	needs	plugin
+git	cli	*	-	system	-	-	-
+mise	manager	>=2026.12.0	2026.12.15	github	-	-	-
+python3	runtime	>=3.9.0	3.14.11	core	python	mise	-
+node	runtime	>=24.14.0	26.15.1	core	node	mise	-
+npm/npx	manager	*	11.21.3	node	-	node	-
+uv/uvx	manager	*	0.14.0	aqua	uv	mise	-
+rust-anything	cli	6.3.0	6.3.0	github	github:erkamyaman/rust-anything	mise	rust-anything
+shrink-anything	cli	0.5.5	0.5.5	github	github:EL4CTEO/shrink-anything	mise	shrink-anything
+fast-anything	cli	3.2.0	3.2.0	npm	npm:@el4cteo/fast-anything	npm/npx	fast-anything
