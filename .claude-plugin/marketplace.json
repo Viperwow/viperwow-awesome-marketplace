@@ -11,8 +11,8 @@
       "description": "Ponytail 5 makes AI coding agents write the least code that works. Rebuilt from the ground up: 53% less code, 41% faster, 26% cheaper, 45% fewer tokens, and 98% of risky logic ships with a test.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "DietrichGebert/ponytail",
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail",
         "ref": "16352ac229eb08a9598dcae48fe9f2b342567d86",
         "sha": "16352ac229eb08a9598dcae48fe9f2b342567d86",
         "tag_pattern": "v{version}"
@@ -23,8 +23,8 @@
       "description": "Keeps long sessions sharp: raw tool output shrinks by 98% before it reaches the context window, and session memory survives compaction, so your agent never loses track of files, tasks or your last ask.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "mksglu/context-mode",
+        "source": "url",
+        "url": "https://github.com/mksglu/context-mode",
         "ref": "5f6298a9bdc480ebc7c88a29c9fbdf38ae2f8cb6",
         "sha": "5f6298a9bdc480ebc7c88a29c9fbdf38ae2f8cb6",
         "tag_pattern": "v{version}"
@@ -35,8 +35,8 @@
       "description": "Makes your agent answer in short, dense replies instead of walls of text: you read faster and pay for fewer tokens, with no measurable quality loss. Proven in an 86-task A/B test.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "JuliusBrussee/caveman",
+        "source": "url",
+        "url": "https://github.com/JuliusBrussee/caveman",
         "ref": "81958ad82f2e2da4417778f81f8a3c838d81b798",
         "sha": "81958ad82f2e2da4417778f81f8a3c838d81b798",
         "tag_pattern": "v{version}"
@@ -47,8 +47,8 @@
       "description": "15 skills that make your agent work like a disciplined engineer: brainstorm, spec, plan, test first, review. Spec-driven development out of the box.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "obra/superpowers",
+        "source": "url",
+        "url": "https://github.com/obra/superpowers",
         "ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
         "sha": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
         "tag_pattern": "v{version}"
@@ -72,8 +72,8 @@
       "description": "Finds what is actually slow, tries a fix in a private copy and proves the time saved, with the diff and the memory cost. Needs the fast-anything CLI on PATH.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "EL4CTEO/fast-anything",
+        "source": "url",
+        "url": "https://github.com/EL4CTEO/fast-anything",
         "ref": "632f1fbcca5edff8f648c0db286e7555765ccf95",
         "sha": "632f1fbcca5edff8f648c0db286e7555765ccf95",
         "tag_pattern": "v{version}"
@@ -84,8 +84,8 @@
       "description": "Deletes dead code, files, dependencies and assets, and keeps each cut only if your own tests still pass. Needs the shrink-anything CLI on PATH.",
       "category": "Productivity",
       "source": {
-        "source": "github",
-        "repo": "EL4CTEO/shrink-anything",
+        "source": "url",
+        "url": "https://github.com/EL4CTEO/shrink-anything",
         "ref": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
         "sha": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
         "tag_pattern": "v{version}"
