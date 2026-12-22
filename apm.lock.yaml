@@ -116,6 +116,34 @@ dependencies:
     .claude/skills/ponytail-review/SKILL.md: sha256:33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e
     .claude/skills/ponytail/SKILL.md: sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509
   content_hash: sha256:20569f2d8766157e19d89f862d04de06c604ae26283d3b0237ec3897b86d7dcd
+- repo_url: el4cteo/fast-anything
+  materialization_repo_url: EL4CTEO/fast-anything
+  name: fast-anything
+  host: github.com
+  resolved_commit: 632f1fbcca5edff8f648c0db286e7555765ccf95
+  version: 3.2.0
+  package_type: skill_bundle
+  content_hash: sha256:d430d6ff90cd2cceb55e320691a919c594780a473f55c63ade666d3e137de885
+  declared_license: MIT OR Apache-2.0
+- repo_url: el4cteo/shrink-anything
+  materialization_repo_url: EL4CTEO/shrink-anything
+  name: shrink-anything
+  host: github.com
+  resolved_commit: 49383f36ca29eb0661ff811a4fc7fb868b9d9c9d
+  version: 0.5.5
+  package_type: skill_bundle
+  content_hash: sha256:8b2f00fd6f07ef25f3a937c3ae2df087dbde1ad3a6536b7277a46693251e9e64
+  declared_license: MIT
+- repo_url: erkamyaman/rust-anything
+  name: rust-anything
+  host: github.com
+  resolved_commit: c2f0a304c89c233818ff953ada96edafe5449004
+  version: 6.3.0
+  virtual_path: plugin
+  is_virtual: true
+  package_type: skill_bundle
+  content_hash: sha256:9454ed21620e4a6f3591dfba98d482d32c2f31355fa0fd80ffb30303a3173f03
+  declared_license: MIT
 - repo_url: juliusbrussee/caveman
   materialization_repo_url: JuliusBrussee/caveman
   name: caveman
@@ -1370,6 +1398,15 @@ dependencies:
     .cursor/hooks/superpowers/hooks/session-start: sha256:5c15e62a90ed13ad8e4b3561148c54c26c6ee28b41ec3a55a241f68b400d886d
   content_hash: sha256:6b8d88243a9c06b5a0ade92a2de45d6f12eb7121ac7449f223ad4254f492d8e5
   declared_license: MIT
+- repo_url: pbakaus/impeccable
+  name: impeccable
+  host: github.com
+  resolved_commit: 509ebf43a9540fce3ce67f904ce05768db76649d
+  version: 4.13.16
+  virtual_path: plugin
+  is_virtual: true
+  package_type: skill_bundle
+  content_hash: sha256:02935a1b1ee60853a7de33220ef3d956ff640896d9931bafbc051c4f92d87641
 deployments:
 - kind: project-relative
   target: claude

@@ -37,6 +37,14 @@ apm marketplace add Viperwow/viperwow-awesome-marketplace           # APM
 
 Then install a plugin as `NAME@viperwow-awesome-marketplace`.
 
+Three plugins start their MCP server from a CLI that the plugin does not install. Put it on `PATH` first:
+
+| Plugin | CLI |
+| --- | --- |
+| `fast-anything` | `npm i -g @el4cteo/fast-anything` |
+| `shrink-anything` | `npm i -g @el4cteo/shrink-anything` or `cargo install shrink-anything` |
+| `rust-anything` | `cargo install rust-anything` ([other installers](https://github.com/erkamyaman/rust-anything/blob/main/docs/install.md)) |
+
 `apm.lock.yaml` pins each package to a commit and a content hash.
 
 ## Check

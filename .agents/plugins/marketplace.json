@@ -8,7 +8,7 @@
       "name": "ponytail",
       "source": {
         "source": "url",
-        "url": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
         "ref": "16352ac229eb08a9598dcae48fe9f2b342567d86",
         "sha": "16352ac229eb08a9598dcae48fe9f2b342567d86",
         "tag_pattern": "v{version}"
@@ -23,7 +23,7 @@
       "name": "context-mode",
       "source": {
         "source": "url",
-        "url": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
         "ref": "5f6298a9bdc480ebc7c88a29c9fbdf38ae2f8cb6",
         "sha": "5f6298a9bdc480ebc7c88a29c9fbdf38ae2f8cb6",
         "tag_pattern": "v{version}"
@@ -38,7 +38,7 @@
       "name": "caveman",
       "source": {
         "source": "url",
-        "url": "JuliusBrussee/caveman",
+        "url": "https://github.com/JuliusBrussee/caveman",
         "ref": "81958ad82f2e2da4417778f81f8a3c838d81b798",
         "sha": "81958ad82f2e2da4417778f81f8a3c838d81b798",
         "tag_pattern": "v{version}"
@@ -53,7 +53,7 @@
       "name": "superpowers",
       "source": {
         "source": "url",
-        "url": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
         "ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
         "sha": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
         "tag_pattern": "v{version}"
@@ -79,6 +79,68 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "fast-anything",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "ref": "632f1fbcca5edff8f648c0db286e7555765ccf95",
+        "sha": "632f1fbcca5edff8f648c0db286e7555765ccf95",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "shrink-anything",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EL4CTEO/shrink-anything",
+        "ref": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
+        "sha": "49383f36ca29eb0661ff811a4fc7fb868b9d9c9d",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rust-anything",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "path": "plugin",
+        "ref": "c2f0a304c89c233818ff953ada96edafe5449004",
+        "sha": "c2f0a304c89c233818ff953ada96edafe5449004",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable",
+        "path": "plugin",
+        "ref": "509ebf43a9540fce3ce67f904ce05768db76649d",
+        "sha": "509ebf43a9540fce3ce67f904ce05768db76649d",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
     }
   ]
 }
