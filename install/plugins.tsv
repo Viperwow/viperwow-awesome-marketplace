@@ -1,0 +1,15 @@
+# What each plugin has and what each part needs, read by install.sh and install.ps1.
+# Fields are tab-separated: plugin, version at the commit the catalog pins
+# (the commit itself when the plugin has no version), then one field per part.
+# A part is skills, agents, commands, hooks or mcp, written as part or part=needs.
+# needs is a comma list of tools, each with an optional range: node>=22.5.0.
+# plugin	version	parts
+ponytail	5.3.2	skills	hooks=node
+context-mode	1.0.169	skills	hooks=node>=22.5.0	mcp=node>=22.5.0,npm/npx
+caveman	4.0.1	skills	agents	commands	hooks=node>=18.0.0
+superpowers	7.0.0	skills	hooks=bash
+hookify	ea10b21	skills	agents	commands	hooks=python3
+impeccable	4.13.16	skills	agents	hooks=sh
+fast-anything	3.2.0	skills=fast-anything	mcp=fast-anything
+shrink-anything	0.5.5	skills=shrink-anything	commands=shrink-anything	mcp=shrink-anything
+rust-anything	6.3.0	skills=rust-anything	mcp=rust-anything
